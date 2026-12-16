@@ -112,3 +112,17 @@ h1, h2, h3, p, ul, ol { margin: 0; }
   .top8 { grid-template-columns: repeat(4, 1fr); }
   .tile-art { font-size: 16px; }
 }
+
+/* full-width desktop layout, like the old profiles */
+@media (min-width: 760px) {
+  body { font-size: 14px; }
+  .topnav-inner, .page, .footer { max-width: 1920px; padding-left: 2.5vw; padding-right: 2.5vw; }
+  .topnav-title { font-size: 18px; }
+  .col-left { flex: 0 0 clamp(300px, 28%, 440px); }
+  .profile-name { font-size: 22px; }
+  .profile-photo { width: 160px; height: 160px; }
+  .box-head { font-size: 14px; }
+  .info { font-size: 14px; }
+  .top8 { grid-template-columns: repeat(4, minmax(0, 170px)); justify-content: space-around; }
+  .tile-name { font-size: 13px; }
+}
